@@ -40,7 +40,7 @@ Ultimately, this repository aims to bridge the gap between practical implementat
 |------|----------|---------------|-------------|
 | **Day 1** | Traditional NLP for Sentiment Analysis | [Open Notebook](./notebooks/Day1_Traditional_NLP.ipynb) | Text Preprocessing, Bag of Words, TF-IDF, Logistic Regression, Sentiment Analysis |
 | **Day 2** | Semantic Word Embeddings with Word2Vec | [Open Notebook](./notebooks/Day2_Word_Embeddings.ipynb) | Word Embeddings, Word2Vec, CBOW, Skip-Gram, Document Embeddings, Sentiment Analysis |
-| **Day 3** *(Coming Soon)* | Contextual NLP using BERT | Coming Soon | Transformers, Tokenization, Fine-tuning, Contextual Embeddings |
+| **Day 3**  | Contextual NLP using BERT | [Open Notebook](./notebooks/Day3_Contextual_NLP_BERT.ipynb) | Transformers, Tokenization, Fine-tuning, Contextual Embeddings |
 | **Day 4** *(Coming Soon)* | Fairness and Bias in NLP | Coming Soon | Fairness Metrics, Bias Detection, Bias Mitigation |
 | **Day 5** *(Coming Soon)* | Explainable NLP | Coming Soon | SHAP, LIME, Feature Attribution, Error Analysis |
 
@@ -75,7 +75,7 @@ classical-to-modern-nlp/
 ├── notebooks/
 │   ├── Day1_Traditional_NLP.ipynb
 │   ├── Day2_Word_Embeddings.ipynb
-│   ├── Day3_BERT.ipynb (Coming Soon)
+│   ├── Day3_Contextual_NLP_BERT.ipynb 
 │   ├── Day4_Fairness.ipynb (Coming Soon)
 │   └── Day5_Explainability.ipynb (Coming Soon)
 │
